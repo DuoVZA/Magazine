@@ -14,6 +14,7 @@ class Magazine
 public:
 	Magazine();
 	Magazine(string n, string d, string t, string em, int y);
+	Magazine(const Magazine& obj);
 
 	void Input();
 	void Print();
@@ -32,5 +33,3 @@ public:
 
 	static int GetCount();
 };
-
-int Magazine::countMagazines = 0;

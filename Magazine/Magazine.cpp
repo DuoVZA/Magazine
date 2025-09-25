@@ -18,6 +18,16 @@ Magazine::Magazine(string n, string d, string t, string em, int y)
 	countMagazines++;
 }
 
+Magazine::Magazine(const Magazine& obj)
+{
+	name = obj.name;
+	description = obj.description;
+	tell = obj.tell;
+	email = obj.email;
+	year = obj.year;
+	countMagazines++;
+}
+
 void Magazine::Input()
 {
 	char buff[100];
@@ -103,3 +113,4 @@ int Magazine::GetCount()
 	return countMagazines;
 }
 
+int Magazine::countMagazines = 0;

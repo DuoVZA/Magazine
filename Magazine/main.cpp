@@ -19,5 +19,5 @@ int main()
 	mag3.GetDescription();
 	mag3.Print();
 
-	cout << Magazine::GetCount() << endl;
+	cout << "Count of magazines: " << Magazine::GetCount() << endl;
 }
