@@ -10,6 +10,7 @@ class Magazine
 	string tell;
 	string email;
 	int year;
+	static int countMagazines;
 public:
 	Magazine();
 	Magazine(string n, string d, string t, string em, int y);
@@ -17,16 +18,19 @@ public:
 	void Input();
 	void Print();
 
-	//void setname(string n);
-	//void setdescription(string d);
-	//void settell(string t);
-	//void setemail(string em);
-	//void setyear(int y);
+	void SetName(string n);
+	void SetDescription(string d);
+	void SetTell(string t);
+	void SetEmail(string em);
+	void SetYear(int y);
 
-	//void getname();
-	//void getdescription();
-	//void gettell();
-	//void getemail();
-	//void getyear();
+	string GetName();
+	string GetDescription();
+	string GetTell();
+	string GetEmail();
+	int GetYear();
+
+	static int GetCount();
 };
 
+int Magazine::countMagazines = 0;
